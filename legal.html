@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Legal Notice - WestCraft Home builder</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+
+  <link rel="icon" type="image/png" href="/icon-logo/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/icon-logo/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/icon-logo/apple-touch-icon.png">
+  <link rel="manifest" href="/icon-logo/site.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="WestCraft">
+
+  <link rel="stylesheet" href="footer.css" />
+  <link rel="stylesheet" href="nav.css">
+</head>
+
+<body>
+      <!-- Header -->
+    <header class="header" id="main-header">
+  <a href="#" class="header__logo">
+    <img src="picture/westcraft-logo.png" alt="WestCraft Logo" class="logo-mobile">
+  </a>
+
+  <ion-icon name="menu-outline" class="header__toggle" id="nav-toggle"></ion-icon>
+
+  <nav class="nav" id="nav-menu">
+    <div class="nav__content bd-grid">
+      <ion-icon name="close-outline" class="nav__close" id="nav-close"></ion-icon>
+
+      <div class="header-left">
+        <img src="picture/westcraft-logo.png" alt="WestCraft Logo" class="logo" />
+        <img src="picture/westcraft-logo.png" alt="WestCraft Logo" class="logo logo-menu" />
+      </div>
+
+      <div class="nav__menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link nav__link-1 active">Home</a></li>
+          <span class="dash-header">|</span>
+          <li class="nav__item"><a href="index.html#locations-section" class="nav__link nav__link-1">Process</a></li>
+          <span class="dash-header">|</span>
+
+          <!-- 🔹 TILE DROPDOWN -->
+          <li class="nav__item dropdown">
+            <a href="divsion.html" class="nav__link dropdown-toggle">Divisions</a>
+            <ul class="dropdown-menu">
+              <li><a href="divsion.html#tile-section">Tile</a></li>
+              <li><a href="divsion.html#stone-section">Stone</a></li>
+              <li><a href="build.html#remodel-section">Remodel</a></li>
+              <li><a href="build.html#home-section">Home</a></li>
+            </ul>
+          </li>
+
+          <span class="dash-header">|</span>
+        <li class="nav__item"><a href="service.html#showcase" target="_blank" class="nav__link nav__link-1">About</a></li>
+
+          <a href="service.html#contact" target="_blank" class="cta" style="display: none;">Schedule a Consultation</a>
+        </ul>
+      </div>
+
+      <div class="nav-social" id="nav-social">
+        <a href="service.html#contact" target="_blank" class="cta">Lets Chat</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+  <section class="legal-section container hero-section">
+    <h1>Legal Notice</h1>
+
+    <h2>Business Information</h2>
+    <p>WestCraft is a registered business operating in accordance with local, state, and federal regulations. All content on this site is protected by copyright law.</p>
+
+    <h2>Intellectual Property</h2>
+    <ul>
+      <li>All trademarks, service marks, and trade names are proprietary to AzWestCraft.</li>
+      <li>Unauthorized use of any content may violate copyright and trademark laws.</li>
+    </ul>
+
+    <h2>Legal Compliance</h2>
+    <p>You agree to comply with all applicable laws when using this website, including export and re-export control laws and regulations.</p>
+
+    <h2>Enforcement</h2>
+    <p>AzWestCraft reserves the right to investigate and prosecute any violations of these terms to the fullest extent of the law.</p>
+  </section>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggleMenu = document.getElementById('nav-toggle');
+    const closeMenu = document.getElementById('nav-close');
+    const navMenu = document.getElementById('nav-menu');
+
+    if (toggleMenu && closeMenu && navMenu) {
+      toggleMenu.addEventListener('click', () => {
+        navMenu.classList.toggle('show');
+      });
+
+      closeMenu.addEventListener('click', () => {
+        navMenu.classList.remove('show');
+      });
+
+      const navLinks = document.querySelectorAll('.nav__link');
+      navLinks.forEach(link =>
+        link.addEventListener('click', () => {
+          navMenu.classList.remove('show');
+        })
+      );
+    } else {
+      console.warn("One or more nav elements not found");
+    }
+  });
+</script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
